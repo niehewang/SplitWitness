@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Cite the software and identify the exact snapshot used in your experiments."
+title: "SplitWitness"
+type: software
+authors:
+  - name: "SplitWitness contributors"
+abstract: "Weight-space attribution and simultaneous lower counts for partial reuse of low-rank language model adapters."
+keywords:
+  - model forensics
+  - recipient attribution
+  - low-rank adaptation
+  - simultaneous inference
